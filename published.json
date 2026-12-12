@@ -1,0 +1,25 @@
+{
+  "hidden_gifts": {
+    "name": "Hidden Gifts",
+    "version": "3.0.1",
+    "category": "utils",
+    "usage": "пассивно",
+    "source": "",
+    "message_id": 14,
+    "updated_at": "2026-08-13T11:05:12"
+  },
+  "link_preview": {
+    "name": "Link Preview",
+    "version": "1.0.0",
+    "category": "media",
+    "message_id": 16,
+    "updated_at": "2026-08-13T12:27:25"
+  },
+  "bulk_forward": {
+    "name": "Bulk Forward",
+    "version": "1.0.0",
+    "category": "utils",
+    "message_id": 17,
+    "updated_at": "2026-08-13T12:31:50"
+  }
+}
