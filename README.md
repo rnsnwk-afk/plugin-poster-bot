@@ -1,4 +1,15 @@
+<div align="center">
+
 # Plugin Poster
+
+**Оформляет посты о плагинах для канала прямо из файла плагина**
+
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Бот-оформитель постов для канала с плагинами.
 
