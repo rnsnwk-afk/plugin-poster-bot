@@ -12,7 +12,10 @@
 
 <p align="center"><strong>Оформляет посты о плагинах для канала прямо из файла плагина</strong></p>
 
-<p align="center"><sub>Python · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/plug.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
